@@ -1,32 +1,33 @@
 project:
-  type: website
-  output-dir: docs
+  type: book
+  output-dir: _book
 
-author: "Adam S. Darwich"
-date: "2026-08-06"
-
-website:
+book:
   title: "Statistics for Medical Engineers"
-
-  sidebar:
-    search: true
-    contents:
-      - index.qmd
-      - part_01.qmd
-      - part_02.qmd
-      - part_03.qmd
-      - part_04.qmd
-      - part_05a.qmd
-      - part_05b.qmd
-      - part_06.qmd
-      - part_07.qmd
-      - summary.qmd
-      - references.qmd
+  author: "Adam S. Darwich"
+  date: "8/6/2026"
+  chapters:
+    - index.qmd
+    - part_01.qmd
+    - part_02.qmd
+    - part_03.qmd
+    - part_04.qmd
+    - part_05a.qmd
+    - part_05b.qmd
+    - part_06.qmd
+    - part_07.qmd
+    - summary.qmd
+    - references.qmd
 
 bibliography: references.bib
 
 format:
-  html:
-    theme: cosmo
-    toc: true
-    toc-depth: 3
+#   html:
+#     theme:
+#       - cosmo
+#       - brand
+  pdf:
+    documentclass: scrreprt
+
+
+

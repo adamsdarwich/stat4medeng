@@ -1,11 +1,11 @@
 project:
-  type: book
-  output-dir: _book
+  type: book # Sets the structure for both HTML and PDF generation
+  title: "Statistics for Medical Engineers"
+  output-dir: docs # Default location for all outputs
+
+author: "Adam S. Darwich"
 
 book:
-  title: "Statistics for Medical Engineers"
-  author: "Adam S. Darwich"
-  date: "8/6/2026"
   chapters:
     - index.qmd
     - part_01.qmd
@@ -22,12 +22,10 @@ book:
 bibliography: references.bib
 
 format:
-#   html:
-#     theme:
-#       - cosmo
-#       - brand
+  html:
+    theme: cosmo # Takes the 'cosmo' theme from web config
+    toc: true     # Enables table of contents
+    toc-depth: 3  # Sets depth to 3
+    
   pdf:
-    documentclass: scrreprt
-
-
-
+    documentclass: scrreprt # Takes the 'scrreprt' class from book config

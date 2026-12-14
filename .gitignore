@@ -2,8 +2,7 @@
 /_site/
 .DS_Store
 *.pdf
-/._book/
-docs/
+/._book/clear
 
 
 **/*.quarto_ipynb

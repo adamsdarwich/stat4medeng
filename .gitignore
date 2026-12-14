@@ -3,7 +3,7 @@
 .DS_Store
 *.pdf
 /._book/
-
+docs/
 
 
 **/*.quarto_ipynb
